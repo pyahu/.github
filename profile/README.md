@@ -4,7 +4,7 @@
   </a>
 </p>
 
-<h3 align="center">Pyahu Platform</h3>
+<h3 align="center">Pyahu</h3>
 
 <p align="center">
   <strong>Great software. Built on better foundations.</strong><br />
@@ -43,7 +43,7 @@ pieces as your workflow grows.
 | 2 | Create | [Initializer](#pyahu-initializer) | Start with the right foundations |
 | 3 | Develop | [Line](#pyahu-line-coming-soon) | From a refined ticket to a reviewed pull request |
 | 4 | Validate | [CLI](#pyahu-cli) | Make local development real |
-| 5 | Operate | [Open Cluster Foundation](#pyahu-open-cluster-foundation) and [Cloud](#pyahu-cloud-enterprise) | Build infrastructure you understand |
+| 5 | Operate | [Open Cluster Foundation](#open-cluster-foundation) and [Cloud](#pyahu-cloud-enterprise) | Build infrastructure you understand |
 
 ## Community projects
 
@@ -51,8 +51,8 @@ pieces as your workflow grows.
 | --- | --- | --- |
 | [**Toolchain**](https://github.com/pyahu/toolchain) | Curated developer tools managed by mise; stable profiles pin exact versions on every workstation | ✅ Available |
 | [**CLI**](https://github.com/pyahu/cli) | Local Kubernetes (k3d) with the services your app needs, in one command | ✅ Available |
-| [**Initializer**](https://github.com/pyahu/initializer) | Production guides for Spring Boot services and a generator that starts a project already following them | ✅ Available (public preview) |
-| [**Open Cluster Foundation**](https://github.com/pyahu/open-cluster-foundation) | Production-grade Kubernetes from zero: Terraform plus an observable service layer | ✅ OCI available |
+| [**Initializer**](https://github.com/pyahu/initializer) | Production guides for Spring Boot services and a generator that starts a project already following them | 🧪 Public preview |
+| [**Open Cluster Foundation**](https://github.com/pyahu/open-cluster-foundation) | Kubernetes foundations for OCI, with Terraform and an observable service layer | ✅ OCI available |
 | **Line** | Carries a refined story to a reviewed pull request, with code deciding what is ready and when to stop | 🛠️ Coming soon |
 
 ### Pyahu Toolchain
@@ -93,12 +93,12 @@ eval "$(pyahu env)"            # connect your apps
 
 Docs: [cli.pyahu.io](https://cli.pyahu.io). Repository: [github.com/pyahu/cli](https://github.com/pyahu/cli)
 
-### Pyahu Open Cluster Foundation
+### Open Cluster Foundation
 
 **Build infrastructure you understand.** Production-oriented Kubernetes foundations: a Terraform
-foundation per provider plus a provider-agnostic Helmfile base with Envoy Gateway, cert-manager,
-CloudNativePG, Kafka, observability (Prometheus, Loki, Tempo, Grafana) and Argo CD. Every version
-is pinned and validated in CI. OCI/OKE today, with more providers on the roadmap.
+foundation per provider and a provider-agnostic Helmfile base for ingress, TLS, GitOps and
+observability, with optional database, messaging, cache, identity and secrets operators. Every
+version is pinned and validated in CI. OCI (OKE) today, with more providers on the roadmap.
 
 Docs: [ocf.pyahu.io](https://ocf.pyahu.io). Repository: [github.com/pyahu/open-cluster-foundation](https://github.com/pyahu/open-cluster-foundation)
 
@@ -149,9 +149,10 @@ Ready story → Story rules → Implementation → Checks → Review → Pull re
 Community and Enterprise are complementary ways to adopt Pyahu: choose what you run yourself, and
 where you want our team alongside yours.
 
-**Pyahu Cloud** gives your code a place to run, with managed delivery and operations, isolated
-environments, PostgreSQL and observability. It is JVM-first and comes with guided adoption, an
-adoption path built around your team and a direct relationship with the people building Pyahu.
+**Pyahu Cloud** runs your code in production with managed delivery and operations, isolated
+environments, PostgreSQL and observability: in Pyahu's cluster, or in your own cluster through the
+Pyahu Kubernetes Operator. It is JVM-first and comes with guided adoption, an adoption path built
+around your team and a direct relationship with the people building Pyahu.
 
 [Talk to the team](https://pyahu.io#contact)
 
