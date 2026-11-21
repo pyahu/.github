@@ -49,7 +49,7 @@ pieces as your workflow grows.
 
 | Project | What it does | Status |
 | --- | --- | --- |
-| [**Toolchain**](https://github.com/pyahu/toolchain) | Curated developer tools managed by mise, with consistent versions on every workstation | ✅ Available |
+| [**Toolchain**](https://github.com/pyahu/toolchain) | Curated developer tools managed by mise; stable profiles pin exact versions on every workstation | ✅ Available |
 | [**CLI**](https://github.com/pyahu/cli) | Local Kubernetes (k3d) with the services your app needs, in one command | ✅ Available |
 | [**Initializer**](https://github.com/pyahu/initializer) | Production guides for Spring Boot services and a generator that starts a project already following them | ✅ Available (public preview) |
 | [**Open Cluster Foundation**](https://github.com/pyahu/open-cluster-foundation) | Production-grade Kubernetes from zero: Terraform plus an observable service layer | ✅ OCI available |
@@ -60,13 +60,20 @@ pieces as your workflow grows.
 **Get the team on the same page.** A curated, composable set of CLI tools, organized by category
 and managed with [mise](https://mise.jdx.dev). No dev container and no per-language version
 managers. You get a small cross-stack baseline plus the workflow profiles you choose:
-`workstation`, `java`, `go`, `python`, `node`, `cloud`, `ai` and `arch`.
+`workstation`, `java`, `go`, `python`, `node`, `cloud`, `ai` and `arch`. Stable profiles pin exact
+versions; the `ai` profile follows recent releases.
+
+Requires [mise](https://mise.jdx.dev/getting-started.html):
 
 ```sh
 git clone https://github.com/pyahu/toolchain.git ~/.config/pyahu-toolchain
 cd ~/.config/pyahu-toolchain
-./install.sh workstation java cloud   # pick the profiles you use
+./install.sh workstation java cloud   # pick the profiles you use; it links the config
+export MISE_ENV=workstation,java,cloud
+mise install
 ```
+
+Add mise activation and the same `MISE_ENV` value to your shell startup file to keep the setup.
 
 Docs: [toolchain.pyahu.io](https://toolchain.pyahu.io). Repository: [github.com/pyahu/toolchain](https://github.com/pyahu/toolchain)
 
