@@ -15,7 +15,8 @@
 <p align="center">
   <a href="https://pyahu.io">Website</a> &middot;
   <a href="https://pyahu.io/pt">Português</a> &middot;
-  <a href="https://cli.pyahu.io">CLI docs</a> &middot;
+  <a href="https://initializer.pyahu.io">Guides</a> &middot;
+  <a href="https://start.pyahu.io">Starter</a> &middot;
   <a href="https://pyahu.io#contact">Contact</a>
 </p>
 
@@ -39,8 +40,8 @@ pieces as your workflow grows.
 | # | Step | Tool | Goal |
 | --- | --- | --- | --- |
 | 1 | Prepare | [Toolchain](#pyahu-toolchain) | Get the team on the same page |
-| 2 | Create | [Initializer](#pyahu-initializer-coming-soon) | Start with the right foundations |
-| 3 | Develop | [AI Factory](#pyahu-ai-factory-coming-soon) | Build with AI and keep the discipline |
+| 2 | Create | [Initializer](#pyahu-initializer) | Start with the right foundations |
+| 3 | Develop | [Line](#pyahu-line-coming-soon) | From a refined ticket to a reviewed pull request |
 | 4 | Validate | [CLI](#pyahu-cli) | Make local development real |
 | 5 | Operate | [Open Cluster Foundation](#pyahu-open-cluster-foundation) and [Cloud](#pyahu-cloud-enterprise) | Build infrastructure you understand |
 
@@ -50,9 +51,9 @@ pieces as your workflow grows.
 | --- | --- | --- |
 | [**Toolchain**](https://github.com/pyahu/toolchain) | Curated developer tools managed by mise, with consistent versions on every workstation | ✅ Available |
 | [**CLI**](https://github.com/pyahu/cli) | Local Kubernetes (k3d) with the services your app needs, in one command | ✅ Available |
+| [**Initializer**](https://github.com/pyahu/initializer) | Production guides for Spring Boot services and a generator that starts a project already following them | ✅ Available (public preview) |
 | [**Open Cluster Foundation**](https://github.com/pyahu/open-cluster-foundation) | Production-grade Kubernetes from zero: Terraform plus an observable service layer | ✅ OCI available |
-| **Initializer** | Projects generated with your architecture and delivery practices already in place | 🛠️ Coming soon |
-| **AI Factory** | An AI coding harness with an Extreme Programming workflow | 🛠️ Coming soon (not production-ready yet) |
+| **Line** | Carries a refined story to a reviewed pull request, with code deciding what is ready and when to stop | 🛠️ Coming soon |
 
 ### Pyahu Toolchain
 
@@ -67,7 +68,7 @@ cd ~/.config/pyahu-toolchain
 ./install.sh workstation java cloud   # pick the profiles you use
 ```
 
-Repository: [github.com/pyahu/toolchain](https://github.com/pyahu/toolchain)
+Docs: [toolchain.pyahu.io](https://toolchain.pyahu.io). Repository: [github.com/pyahu/toolchain](https://github.com/pyahu/toolchain)
 
 ### Pyahu CLI
 
@@ -92,34 +93,49 @@ foundation per provider plus a provider-agnostic Helmfile base with Envoy Gatewa
 CloudNativePG, Kafka, observability (Prometheus, Loki, Tempo, Grafana) and Argo CD. Every version
 is pinned and validated in CI. OCI/OKE today, with more providers on the roadmap.
 
-Repository: [github.com/pyahu/open-cluster-foundation](https://github.com/pyahu/open-cluster-foundation)
+Docs: [ocf.pyahu.io](https://ocf.pyahu.io). Repository: [github.com/pyahu/open-cluster-foundation](https://github.com/pyahu/open-cluster-foundation)
 
-### Pyahu Initializer (coming soon)
+### Pyahu Initializer
 
-**Your next project, your team's standards.** Choose *how* to build, not just which dependencies to
-install. Initializer turns architecture and organizational practices into a consistent starting
-point:
+**Start with the right foundations.** 24 guides that explain each production decision for a Spring
+Boot service, from the first build to Kubernetes, and a generator that starts a project already
+following them:
 
-- **Projects:** Spring Boot, Quarkus and Next.js
-- **Structure:** monorepo or multi-repo; single frontend or microfrontends
-- **Architecture and delivery:** layered or hexagonal; GitHub Actions or GitLab CI
-- **Observability by design:** OpenTelemetry, Grafana, Prometheus, Loki, Tempo and GlitchTip
+- **Service:** Spring Boot 4 on Java 25, REST contract first
+- **Architecture:** hexagonal or DDD layered, checked by tests
+- **Options:** PostgreSQL with migrations, OIDC and a Next.js frontend
+- **Production:** OpenTelemetry, a hardened container image, GitHub Actions and Kubernetes manifests
 
-### Pyahu AI Factory (coming soon)
+Every supported combination is generated, built and started by CI before it ships.
+
+```sh
+curl https://start.pyahu.io/starter.zip -d name=orders -d database=postgres -o orders.zip
+```
+
+Guides: [initializer.pyahu.io](https://initializer.pyahu.io). Generator: [start.pyahu.io](https://start.pyahu.io).
+Repository: [github.com/pyahu/initializer](https://github.com/pyahu/initializer)
+
+### Pyahu Line (coming soon)
 
 > [!IMPORTANT]
-> **Not production-ready yet.** AI Factory is in pre-release: the local workflow runs, but commands
-> and contracts may still change, and capabilities such as dispatch mode are still planned. Launch is
-> coming soon at **ai.pyahu.io**.
+> **In development.** Line is not available yet. It works with Linear today and will be open sourced
+> as a Community project.
 
-**AI moves fast. Give it an engineering process.** A harness powered by Pi as the model runtime,
-with an Extreme Programming workflow, curated skills and specialized agents. Turn a story into an
-explicit agreement, work through the test cycle and review the result, while your team sets the
-boundaries. Works with hosted, local or in-house models.
+**AI writes the code. Your process decides what ships.** Line takes a story your team has refined and
+carries it to a reviewed pull request, with nobody in the middle. The model writes and reviews;
+everything else is code that reads files: whether the story is ready, whether the change works and
+when to stop.
 
 ```
-Story → Refinement → Test first (red, green, refactor) → Implementation → Review
+Ready story → Story rules → Implementation → Checks → Review → Pull request → A person decides
 ```
+
+- **Story rules:** code checks title, estimate and acceptance criteria; a story that fails goes back to its author.
+- **Implementation:** one model session, test first.
+- **Checks:** the project's own build and test commands, run by Line.
+- **Review:** a second model, read only.
+- **Your standard:** a rules file based on Extreme Programming, which each project can adjust rule by rule.
+- **Limits:** time, cost and repairs are capped for every story, and files such as CI and agent instructions are never touched.
 
 ## Pyahu Cloud (Enterprise)
 
