@@ -7,16 +7,16 @@
 <h3 align="center">Pyahu</h3>
 
 <p align="center">
-  <strong>Great software. Built on better foundations.</strong><br />
-  A development suite that brings good practices, automation and AI into your team's everyday work.<br />
-  From the first project to production.
+  <strong>An open source platform to build better software, from idea to production.</strong><br />
+  One project for each part of the work: your tools, new services and their production guides,<br />
+  local development and the Kubernetes infrastructure they run on.
 </p>
 
 <p align="center">
   <a href="https://pyahu.io">Website</a> &middot;
-  <a href="https://pyahu.io/pt">Português</a> &middot;
-  <a href="https://initializer.pyahu.io">Guides</a> &middot;
-  <a href="https://start.pyahu.io">Starter</a> &middot;
+  <a href="https://pyahu.io/docs">Docs</a> &middot;
+  <a href="https://initializer.pyahu.io/guides/">Production guides</a> &middot;
+  <a href="https://start.pyahu.io">Generator</a> &middot;
   <a href="https://pyahu.io#contact">Contact</a>
 </p>
 
@@ -43,7 +43,7 @@ pieces as your workflow grows.
 | 2 | Create | [Initializer](#pyahu-initializer) | Start with the right foundations |
 | 3 | Develop | [Line](#pyahu-line-coming-soon) | From a refined ticket to a reviewed pull request |
 | 4 | Validate | [CLI](#pyahu-cli) | Make local development real |
-| 5 | Operate | [Open Cluster Foundation](#open-cluster-foundation) and [Cloud](#pyahu-cloud-enterprise) | Build infrastructure you understand |
+| 5 | Operate | [Open Cluster Foundation](#open-cluster-foundation) | Build infrastructure you understand |
 
 ## Community projects
 
@@ -66,7 +66,7 @@ versions; the `ai` profile follows recent releases.
 Requires [mise](https://mise.jdx.dev/getting-started.html):
 
 ```sh
-git clone https://github.com/pyahu/toolchain.git ~/.config/pyahu-toolchain
+git clone --branch v1.1.1 --depth 1 https://github.com/pyahu/toolchain.git ~/.config/pyahu-toolchain
 cd ~/.config/pyahu-toolchain
 ./install.sh workstation java cloud   # pick the profiles you use; it links the config
 export MISE_ENV=workstation,java,cloud
@@ -104,22 +104,23 @@ Docs: [ocf.pyahu.io](https://ocf.pyahu.io). Repository: [github.com/pyahu/open-c
 
 ### Pyahu Initializer
 
-**Start with the right foundations.** 24 guides that explain each production decision for a Spring
+**Start with the right foundations.** 26 production guides that explain each decision for a Spring
 Boot service, from the first build to Kubernetes, and a generator that starts a project already
 following them:
 
-- **Service:** Spring Boot 4 on Java 25, REST contract first
+- **Service:** Spring Boot 4 on Java 25, gRPC or REST, contract first
 - **Architecture:** hexagonal or DDD layered, checked by tests
-- **Options:** PostgreSQL with migrations, OIDC and a Next.js frontend
+- **Options:** PostgreSQL with migrations, OIDC, a Next.js frontend or a monorepo of verticals
+- **Local loop:** real dependencies with the Pyahu CLI, `mise run dev`, and the service in the local cluster
 - **Production:** OpenTelemetry, a hardened container image, GitHub Actions and Kubernetes manifests
 
-Every supported combination is generated, built and started by CI before it ships.
+CI builds and starts all 16 combinations of a service, plus REST, Docker Compose and monorepo samples.
 
 ```sh
 curl https://start.pyahu.io/starter.zip -d name=orders -d database=postgres -o orders.zip
 ```
 
-Guides: [initializer.pyahu.io](https://initializer.pyahu.io). Generator: [start.pyahu.io](https://start.pyahu.io).
+Production guides: [initializer.pyahu.io/guides](https://initializer.pyahu.io/guides/). Generator: [start.pyahu.io](https://start.pyahu.io).
 Repository: [github.com/pyahu/initializer](https://github.com/pyahu/initializer)
 
 ### Pyahu Line (coming soon)
@@ -144,18 +145,6 @@ Ready story → Story rules → Implementation → Checks → Review → Pull re
 - **Your standard:** a rules file based on Extreme Programming, which each project can adjust rule by rule.
 - **Limits:** time, cost and repairs are capped for every story, and files such as CI and agent instructions are never touched.
 
-## Pyahu Cloud (Enterprise)
-
-Community and Enterprise are complementary ways to adopt Pyahu: choose what you run yourself, and
-where you want our team alongside yours.
-
-**Pyahu Cloud** runs your code in production with managed delivery and operations, isolated
-environments, PostgreSQL and observability: in Pyahu's cluster, or in your own cluster through the
-Pyahu Kubernetes Operator. It is JVM-first and comes with guided adoption, an adoption path built
-around your team and a direct relationship with the people building Pyahu.
-
-[Talk to the team](https://pyahu.io#contact)
-
 ## Get involved
 
 - ⭐ Star and watch the projects above to follow their progress.
@@ -163,4 +152,4 @@ around your team and a direct relationship with the people building Pyahu.
 - 🤝 Pull requests are welcome. Source code and configuration are in your hands.
 - ✉️ [hello@pyahu.io](mailto:hello@pyahu.io)
 
-<p align="center"><sub><strong>Pyahu.</strong> Better foundations. Better software.</sub></p>
+<p align="center"><sub><strong>Pyahu.</strong> Open source, from idea to production.</sub></p>
