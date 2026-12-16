@@ -32,19 +32,18 @@ public name is Pyahu; "platform" appears only in the pyahu.io logo.
 
 Use the full name in a product's own introduction and the first time on a page, the short name after that.
 Cards, menus and diagrams that already sit inside Pyahu may use the short names. Never shorten Pyahu CLI to
-"Pyahu", and do not add "Pyahu" to Open Cluster Foundation.
+"Pyahu". Use Guides for explanations, Start for the generator and starter for a generated project.
 
 | Full name | Short name | What it is |
 | --- | --- | --- |
 | Pyahu | Pyahu | The company and the platform |
 | Pyahu Community | Community | The open source projects |
-| Pyahu Enterprise | Enterprise | Adoption with the Pyahu team, and Cloud |
-| Pyahu Toolchain | Toolchain | Developer tools managed by mise |
-| Pyahu CLI | CLI | Local services on k3d and kubectl access to Pyahu Cloud; the command is `pyahu` |
-| Pyahu Initializer | Initializer | Production guides for Spring Boot and the project generator |
-| Pyahu Line | Line | From a refined ticket to a reviewed pull request |
-| Open Cluster Foundation | OCF | Kubernetes foundations, OCI today |
-| Pyahu Cloud | Cloud | Managed operation, in Pyahu's cluster or the customer's through the Pyahu Kubernetes Operator |
+| Pyahu Tools | Tools | Developer tools managed by mise |
+| Pyahu CLI | CLI | Local services on k3d, run with `pyahu` |
+| Pyahu Guides | Guides | Engineering decisions and tested examples |
+| Pyahu Start | Start | Project generator |
+| Pyahu Design System | Design System | React components and tokens |
+| Pyahu K8s | K8s | Shared Kubernetes services and optional infrastructure modules |
 
 Write third-party names as their owners do: Spring Boot, Next.js, Kubernetes, PostgreSQL, OpenTelemetry,
 GitHub Actions, Linear, mise, k3d, OCI, OIDC. Keep configuration identifiers apart from product names: the
@@ -60,11 +59,11 @@ CLI's `redis` service runs Valkey, so write "Valkey (Redis-compatible, service k
 | Not usable yet | Coming soon | Em breve |
 | Offered with the Pyahu team | Guided adoption | Adoção acompanhada |
 
-Current status of each product: Toolchain and CLI, Available. Initializer, Public preview, for both the
-guides and the generator. Open Cluster Foundation, OCI available. Line, Coming soon. Cloud, Guided adoption.
+Tools, CLI and Design System are available. Guides and Start are in public preview.
+K8s offers shared services for Kubernetes. OCI provisioning is available and Azure is experimental.
 Use the same status on every site.
 
-"Draft" is not a product status: it marks an Initializer guide with no tested step.
+"Draft" is not a product status: it marks a guide with no tested step.
 
 A status word starts with a capital letter when it stands alone, as on a card, and is lowercase inside a
 sentence.
@@ -74,12 +73,13 @@ sentence.
 | What | Address |
 | --- | --- |
 | Platform | https://pyahu.io |
-| Community guides index | https://pyahu.io/guides |
-| Toolchain | https://toolchain.pyahu.io |
+| Documentation | https://pyahu.io/docs |
+| Tools | https://tools.pyahu.io |
 | CLI | https://cli.pyahu.io |
-| Initializer guides | https://initializer.pyahu.io |
+| Guides | https://guides.pyahu.io |
 | Project generator | https://start.pyahu.io |
-| Open Cluster Foundation | https://ocf.pyahu.io |
+| Design System | https://design.pyahu.io |
+| K8s | https://k8s.pyahu.io |
 
 ## Portuguese
 
@@ -92,4 +92,4 @@ pod, build and commit. Translate everything else.
 - Headings in sentence case: "Choose profiles", not "Choose Profiles".
 - Numbered lists for steps the reader follows in order; bullets for everything else.
 - Commands in code blocks that run as written. Placeholders look like `<name>`.
-- Prefer a comma, a colon or a full stop to a dash. The Initializer guides use no em or en dashes at all.
+- Prefer a comma, a colon or a full stop to a dash. The guides use no em or en dashes at all.
