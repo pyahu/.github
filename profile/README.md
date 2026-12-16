@@ -26,12 +26,12 @@ Each project works on its own.
 
 | I want to | Project | Documentation |
 | --- | --- | --- |
-| Use the same tool versions across the team | [Tools](https://github.com/pyahu/toolchain) | [Set up a workstation](https://tools.pyahu.io) |
-| Understand a decision about testing, security or deployment | [Guides](https://guides.pyahu.io) | [Browse guides](https://guides.pyahu.io/guides/) |
+| Use the same tool versions across the team | [Tools](https://github.com/pyahu/tools) | [Set up a workstation](https://tools.pyahu.io) |
+| Understand a decision about testing, security or deployment | [Guides](https://github.com/pyahu/guides) | [Browse guides](https://guides.pyahu.io/guides/) |
 | Generate a Spring Boot service or a monorepo with a Next.js portal | [Start](https://start.pyahu.io) | [Follow an example](https://guides.pyahu.io/start-here/) |
 | Run PostgreSQL, messaging and identity services locally from `pyahu.yaml` | [CLI](https://github.com/pyahu/cli) | [Run a local stack](https://cli.pyahu.io) |
 | Build a React interface with your own colors and typography | [Design System](https://github.com/pyahu/design-system) | [Build a screen](https://design.pyahu.io/docs/) · [Try the components](https://design.pyahu.io/lab/#components) |
-| Review traffic, GitOps and observability for a Kubernetes cluster | [K8s](https://github.com/pyahu/open-cluster-foundation) | [Preview a profile](https://k8s.pyahu.io) |
+| Review traffic, GitOps and observability for a Kubernetes cluster | [K8s](https://github.com/pyahu/k8s) | [Preview a profile](https://k8s.pyahu.io) |
 
 ## Contribute
 
